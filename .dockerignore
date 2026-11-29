@@ -1,0 +1,23 @@
+# Local virtual environments (packages are installed inside the image)
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE / git / CI files
+.idea/
+.vscode/
+.git/
+.github/
+
+# Not needed to run the app (model is already trained)
+tests/
+train_model.py
+run_app.py
+requirements-dev.txt
+pytest.ini
+
+# Kept on purpose: app/, model.joblib, requirements.txt
