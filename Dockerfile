@@ -1,6 +1,9 @@
 # 1. Base image: same Python version used to train model.joblib (3.10)
 FROM python:3.10-slim
 
+# Links the GHCR package to this repository (shows up in the repo's Packages box)
+LABEL org.opencontainers.image.source=https://github.com/oleksandrhoshovskyi-svg/SUML1
+
 # 2. Working directory inside the image
 WORKDIR /app
 
