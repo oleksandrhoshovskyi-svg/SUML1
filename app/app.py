@@ -2,7 +2,7 @@ import streamlit as st
 
 from predict import predict
 
-st.title("Iris Species Predictor")
+st.title("Iris Species Predictor 2")
 st.write(
     "Enter the four measurements of an iris flower (in centimeters) and click "
     "**Predict** to find out whether it is a Setosa, Versicolor or Virginica."
